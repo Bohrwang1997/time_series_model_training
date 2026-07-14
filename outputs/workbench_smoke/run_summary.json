@@ -1,0 +1,58 @@
+{
+  "dataset_path": "C:\\Users\\yiren\\Desktop\\Primeton\\train.zip",
+  "device": "cpu",
+  "best_epoch": 1,
+  "best_validation_accuracy": 0.71875,
+  "final_training_accuracy": 0.72,
+  "final_validation_accuracy": 0.71875,
+  "macro_avg_f1": 0.7100464996678836,
+  "weighted_avg_f1": 0.7100464996678835,
+  "best_trial_config": {
+    "experimentName": "smoke-workbench",
+    "datasetPath": "train.zip",
+    "modelFamily": "transformer",
+    "modelName": "numeric-transformer-moe",
+    "learningRate": 0.0005,
+    "weightDecay": 0.0001,
+    "dropout": 0.1,
+    "epochs": 1,
+    "batchSize": 32,
+    "gradientAccumulationSteps": 1,
+    "optimizer": "adamw",
+    "scheduler": "none",
+    "earlyStoppingPatience": 1,
+    "randomSeed": 42,
+    "patchSize": 32,
+    "hiddenDim": 64,
+    "numHeads": 4,
+    "depth": 1,
+    "ffnMultiplier": 2,
+    "numWorkers": 0,
+    "lora": {
+      "enabled": true,
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0.1,
+      "targetModules": [
+        "query",
+        "value"
+      ]
+    },
+    "moe": {
+      "enabled": true,
+      "numExperts": 4,
+      "topK": 2,
+      "capacityFactor": 1.25,
+      "routerType": "topk",
+      "loadBalanceLossWeight": 0.01,
+      "sharedExpert": true
+    },
+    "advancedModules": {
+      "ropeVariant": "dynamic_ntk",
+      "gatedMlp": true,
+      "linearAttention": false,
+      "ssmHybrid": true,
+      "sparseAttention": false
+    }
+  }
+}

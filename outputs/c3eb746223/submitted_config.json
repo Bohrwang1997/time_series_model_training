@@ -1,0 +1,48 @@
+{
+  "experimentName": "numeric-transformer-demo",
+  "datasetPath": "./train.zip",
+  "modelFamily": "transformer",
+  "modelName": "numeric-transformer-moe",
+  "learningRate": 0.0005,
+  "weightDecay": 0.0001,
+  "dropout": 0.1,
+  "epochs": 24,
+  "batchSize": 32,
+  "gradientAccumulationSteps": 2,
+  "optimizer": "adamw",
+  "scheduler": "cosine",
+  "earlyStoppingPatience": 10,
+  "randomSeed": 42,
+  "patchSize": 16,
+  "hiddenDim": 192,
+  "numHeads": 6,
+  "depth": 4,
+  "ffnMultiplier": 4,
+  "numWorkers": 0,
+  "lora": {
+    "enabled": true,
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.1,
+    "targetModules": [
+      "query",
+      "value"
+    ]
+  },
+  "moe": {
+    "enabled": true,
+    "numExperts": 4,
+    "topK": 2,
+    "capacityFactor": 1.25,
+    "routerType": "topk",
+    "loadBalanceLossWeight": 0.01,
+    "sharedExpert": true
+  },
+  "advancedModules": {
+    "ropeVariant": "none",
+    "gatedMlp": false,
+    "linearAttention": false,
+    "ssmHybrid": false,
+    "sparseAttention": false
+  }
+}

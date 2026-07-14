@@ -1,0 +1,33 @@
+{
+  "defaults": {
+    "learningRate": 0.0005,
+    "weightDecay": 0.0001,
+    "dropout": 0.1,
+    "epochs": 24,
+    "batchSize": 32,
+    "gradientAccumulationSteps": 2,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "earlyStoppingPatience": 10,
+    "patchSize": 16,
+    "hiddenDim": 192,
+    "numHeads": 6,
+    "depth": 4,
+    "ffnMultiplier": 4,
+    "moe": {
+      "enabled": true,
+      "numExperts": 4,
+      "topK": 2,
+      "capacityFactor": 1.25,
+      "routerType": "topk",
+      "loadBalanceLossWeight": 0.01,
+      "sharedExpert": true
+    }
+  },
+  "ranges": {
+    "numExperts": [2, 16],
+    "topK": [1, 4],
+    "capacityFactor": [1.0, 2.0],
+    "loadBalanceLossWeight": [0.0, 0.1]
+  }
+}

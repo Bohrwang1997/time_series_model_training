@@ -1,0 +1,27 @@
+{
+  "defaults": {
+    "learningRate": 0.001,
+    "weightDecay": 0.0001,
+    "dropout": 0.1,
+    "epochs": 20,
+    "batchSize": 32,
+    "gradientAccumulationSteps": 1,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "earlyStoppingPatience": 8,
+    "patchSize": 16,
+    "hiddenDim": 128,
+    "numHeads": 4,
+    "depth": 4,
+    "ffnMultiplier": 4
+  },
+  "ranges": {
+    "learningRate": [0.00001, 0.01],
+    "weightDecay": [0.0, 0.1],
+    "dropout": [0.0, 0.5],
+    "loraR": [1, 64],
+    "loraAlpha": [1, 128],
+    "epochs": [1, 200],
+    "batchSize": [1, 256]
+  }
+}

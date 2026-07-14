@@ -1,0 +1,2 @@
+﻿trial_index,sequence_length,num_classes,patch_size,d_model,num_heads,num_layers,ffn_multiplier,dropout,batch_size,learning_rate,optimizer_name,scheduler_name,weight_decay,max_epochs,patience,best_epoch,best_val_accuracy,final_train_accuracy,final_val_accuracy
+1,4096,4,32,64,4,1,2,0.1,64,0.001,adamw,none,0.0001,1,1,1,0.71125,0.7253125,0.71125
